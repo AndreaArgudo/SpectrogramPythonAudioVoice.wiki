@@ -9,6 +9,7 @@ Let`s start!
 In this code you will find how to creature a plot of the signal from wav, after how to get the spectrogram from that voice.  
 
 Sentence Signal:
+
 ![](/Users/Andrea/AnacondaProjects/Lab5/SignalSentenceRandomPatientNH.png)
 
 Sentence Spectrogram:
